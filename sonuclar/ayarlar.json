@@ -1,0 +1,12 @@
+{
+  "siniflar": [
+    "Glioma",
+    "Meningioma",
+    "Tümör yok",
+    "Hipofiz"
+  ],
+  "model": "SVM (RBF)",
+  "boyut": 128,
+  "kfold": 5,
+  "oznitelik_boyutu": 1806
+}

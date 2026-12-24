@@ -1,0 +1,2 @@
+﻿Model,CV Accuracy (ort),CV Accuracy (std),Accuracy,Sensitivity,Specificity,F1,AUC,Eğitim süresi (sn)
+SVM (RBF),0.9325,0.0046,0.9125,0.9125,0.9708,0.9107,0.9814,29.4412

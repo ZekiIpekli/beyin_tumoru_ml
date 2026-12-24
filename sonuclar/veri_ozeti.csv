@@ -1,0 +1,6 @@
+﻿Sınıf,Klasör adı,Eğitim,Test,Toplam,Eğitimdeki oranı (%)
+Glioma,glioma,1400,400,1800,25.0
+Meningioma,meningioma,1400,400,1800,25.0
+Tümör yok,notumor,1400,400,1800,25.0
+Hipofiz,pituitary,1400,400,1800,25.0
+TOPLAM,-,5600,1600,7200,100.0

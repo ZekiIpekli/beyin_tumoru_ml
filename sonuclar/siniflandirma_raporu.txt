@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+      Glioma     0.9412    0.7600    0.8409       400
+  Meningioma     0.8367    0.9225    0.8775       400
+   Tümör yok     0.9259    1.0000    0.9615       400
+     Hipofiz     0.9579    0.9675    0.9627       400
+
+    accuracy                         0.9125      1600
+   macro avg     0.9154    0.9125    0.9107      1600
+weighted avg     0.9154    0.9125    0.9107      1600
